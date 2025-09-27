@@ -1,0 +1,35 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+asyncpg
+alembic
+python-dotenv
+passlib[bcrypt]
+python-jose
+redis
+celery
+httpx
+
+
+# uvicorn app.main:app --reload
+
+# Key	Value
+# username	utkarsh@example.com
+# password	securepassword123
+
+
+# {
+#   "topic": "Redis, PostgreSQL",
+#   "difficulty": "Medium",
+#   "company": "Flipkart"
+# }
+
+
+# {
+#   "username": "Utkarsh",
+#   "email": "utkarsh15@example.com",
+#   "password": "securepassword123"
+# }
+
+
+# python -c "import secrets; print(secrets.token_urlsafe(32))"

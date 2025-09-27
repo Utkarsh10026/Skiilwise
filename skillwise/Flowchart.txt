@@ -1,0 +1,50 @@
+🧭 Development Flowchart – Step-by-Step Approach
+
+graph TD
+A[Project Planning] --> B[Design Backend Models (User, Question, Answer)]
+B --> C[Build FastAPI Backend]
+C --> D[Implement JWT Auth (Signup/Login)]
+D --> E[Setup PostgreSQL with Async SQLAlchemy]
+E --> F[Create CRUD APIs for Users & Questions]
+F --> G[Integrate Groq + LLaMA 3 for AI Question Generation]
+G --> H[Add AI Feedback on Submitted Answers]
+H --> I[Build Streamlit UI (Login, View, Generate, Answer)]
+I --> J[Test Full Workflow (Login → Generate → Answer → Feedback)]
+J --> K[Deploy with Railway / Render]
+
+
+
+
+🌳 Tree-Like Structure of Project Flow
+
+SkillWise AI Interview Platform
+├── 1. Planning & Requirements
+│   ├── Define key features: Question generation, feedback, login
+│   └── Choose stack: FastAPI, PostgreSQL, Groq/LLaMA, Streamlit
+│
+├── 2. Backend Development
+│   ├── User model (id, username, email, password)
+│   ├── Question model (title, body, difficulty, tags, user_id)
+│   └── Auth system with JWT (signup/login)
+│
+├── 3. API Layer with FastAPI
+│   ├── CRUD endpoints: Users, Questions
+│   ├── AI endpoints: /generate, /feedback
+│   └── Async DB integration (SQLAlchemy + PostgreSQL)
+│
+├── 4. AI Integration
+│   ├── Use Groq + LLaMA 3.3 for generating interview questions
+│   └── Implement feedback engine (strengths, weaknesses, suggestions)
+│
+├── 5. Frontend UI with Streamlit
+│   ├── User login/signup page
+│   ├── View and answer questions
+│   └── Generate new questions from topic/difficulty
+│
+├── 6. Testing & Iteration
+│   ├── Test user flows (new user, old user, feedback)
+│   └── Fix edge cases (missing questions, auth errors)
+│
+└── 7. Deployment (Optional)
+    ├── Deploy backend to Railway / Render
+    └── Host Streamlit app or run locally
